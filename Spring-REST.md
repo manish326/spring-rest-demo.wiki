@@ -56,3 +56,52 @@
 	`<version>2.3.1</version>`
 
 `</dependency>`
+
+**Add code for all Java Config: @Configuration**
+
+`@Configuration`
+
+`@EnableWebMvc`
+
+`@ComponentScan("com.luv2code.springdemo")`
+
+`public class DemoAppConfig implements WebMvcConfigurer {`
+
+`}`
+
+**Add code for All java  Config: Servlet Initializer**
+
+Web App Initializer:
+
+* -Spring MVC provides support for web app initialization.
+* -Make sure your code is automatically detected.
+* -your code is used to initialize the servlet container.
+
+`AbstractAnnotationConfigDispatcherServletInitializer`
+
+**Create Spring Rest service using @RestControler**
+
+`@RestController`
+
+`@RequestMapping("/test")`
+
+`public class DemoRestController {`
+
+	`// add code for the "/hello" endpoint`
+	
+	`@GetMapping("/hello")`
+
+	`public String sayHello() {`
+
+		`return "Hello World!";`
+	`}`
+	
+`}`
+
+**URL:** http://localhost:8080/spring-rest-demo/test/hello/
+
+## Important Annotation
+
+* @RestController
+* @RequestMapping
+* @GetMapping
